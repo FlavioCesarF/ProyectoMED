@@ -1,0 +1,116 @@
+sintomas,enfermedad
+fiebre dolor cabeza congestion nasal tos,Gripe
+fiebre alta dolor cuerpo fatiga extrema,Gripe
+fiebre escalofrios dolor muscular,Gripe
+fiebre dolor cabeza fatiga,Gripe
+fiebre tos seca dolor garganta,Gripe
+fiebre alta escalofrios sudoracion,Gripe
+fiebre dolor muscular debilidad,Gripe
+fiebre tos congestion nasal estornudos,Gripe
+fiebre dolor cabeza nauseas,Gripe
+fiebre alta fatiga dolor articulaciones,Gripe
+fiebre tos flema dolor pecho,Gripe
+fiebre escalofrios dolor cabeza congestion,Gripe
+congestion nasal estornudos dolor garganta leve,Resfriado común
+tos seca dolor garganta congestion,Resfriado común
+estornudos frecuentes congestion leve,Resfriado común
+congestion nasal estornudos ojos llorosos,Resfriado común
+congestion nasal estornudos tos leve,Resfriado común
+congestion nasal estornudos dolor cabeza leve,Resfriado común
+congestion nasal estornudos secrecion nasal,Resfriado común
+congestion nasal estornudos malestar general,Resfriado común
+congestion nasal estornudos tos seca,Resfriado común
+congestion nasal estornudos dolor garganta,Resfriado común
+congestion nasal estornudos fatiga leve,Resfriado común
+congestion nasal estornudos ojos irritados,Resfriado común
+dolor cabeza intenso sensibilidad luz,Migraña
+dolor cabeza pulsante nauseas sensibilidad luz,Migraña
+dolor cabeza unilateral aura visual,Migraña
+dolor cabeza intenso nauseas vomitos,Migraña
+dolor cabeza pulsante sensibilidad luz ruido,Migraña
+dolor cabeza intenso unilateral nauseas,Migraña
+dolor cabeza pulsante sensibilidad luz,Migraña
+dolor cabeza intenso aura visual nauseas,Migraña
+dolor cabeza unilateral pulsante sensibilidad,Migraña
+dolor cabeza intenso nauseas sensibilidad,Migraña
+dolor cabeza moderado tension,Dolor de cabeza
+dolor cabeza tension estres,Dolor de cabeza
+dolor cabeza tension cuello rigido,Dolor de cabeza
+dolor cabeza tension hombros,Dolor de cabeza
+dolor cabeza moderado tension cuello,Dolor de cabeza
+dolor cabeza tension estres ansiedad,Dolor de cabeza
+dolor cabeza moderado tension ojos,Dolor de cabeza
+dolor cabeza tension cuello hombros,Dolor de cabeza
+dolor cabeza moderado tension estres,Dolor de cabeza
+dolor cabeza tension cuello rigidez,Dolor de cabeza
+dolor garganta dificultad tragar fiebre,Faringitis
+dolor garganta fiebre ganglios inflamados,Faringitis
+dolor garganta voz ronca dificultad hablar,Faringitis
+dolor garganta fiebre malestar general,Faringitis
+dolor garganta dificultad tragar ganglios,Faringitis
+dolor garganta fiebre dolor cabeza,Faringitis
+dolor garganta dificultad tragar voz ronca,Faringitis
+dolor garganta fiebre tos seca,Faringitis
+dolor garganta dificultad tragar fiebre leve,Faringitis
+dolor garganta fiebre malestar,Faringitis
+dolor garganta dificultad tragar enrojecimiento,Faringitis
+tos persistente flema dificultad respirar,Bronquitis
+tos con flema opresion pecho,Bronquitis
+tos cronica sibilancias dificultad respirar,Bronquitis
+tos productiva opresion toraxica,Bronquitis
+tos persistente flema opresion pecho,Bronquitis
+tos cronica flema dificultad respirar,Bronquitis
+tos productiva sibilancias opresion,Bronquitis
+tos persistente flema dolor pecho,Bronquitis
+tos cronica flema opresion toraxica,Bronquitis
+tos productiva flema dificultad respirar,Bronquitis
+tos persistente flema sibilancias,Bronquitis
+tos cronica opresion pecho dificultad,Bronquitis
+congestion nasal dolor facial presion senos,Sinusitis
+congestion nasal dolor cabeza presion facial,Sinusitis
+congestion nasal dolor dientes superiores,Sinusitis
+congestion nasal dolor facial al inclinarse,Sinusitis
+congestion nasal dolor facial presion senos secrecion,Sinusitis
+congestion nasal dolor cabeza presion senos,Sinusitis
+congestion nasal dolor facial presion al inclinarse,Sinusitis
+congestion nasal dolor dientes presion facial,Sinusitis
+congestion nasal dolor facial secrecion espesa,Sinusitis
+congestion nasal dolor cabeza presion facial,Sinusitis
+congestion nasal dolor facial presion senos tos,Sinusitis
+congestion nasal dolor dientes presion senos,Sinusitis
+dolor estomago nauseas acidez,Gastritis
+dolor abdominal nauseas vomitos,Gastritis
+dolor estomago ardor eructos frecuentes,Gastritis
+dolor abdominal sensacion llenura,Gastritis
+dolor estomago nauseas ardor,Gastritis
+dolor abdominal nauseas acidez,Gastritis
+dolor estomago ardor nauseas,Gastritis
+dolor abdominal sensacion llenura nauseas,Gastritis
+dolor estomago nauseas eructos,Gastritis
+dolor abdominal nauseas ardor,Gastritis
+dolor estomago acidez ardor,Gastritis
+dolor abdominal nauseas sensacion llenura,Gastritis
+erupcion piel picazon enrojecimiento,Dermatitis
+erupcion piel descamacion picazon intensa,Dermatitis
+erupcion piel ampollas picazon,Dermatitis
+erupcion piel enrojecimiento inflamacion,Dermatitis
+erupcion piel picazon enrojecimiento descamacion,Dermatitis
+erupcion piel picazon intensa enrojecimiento,Dermatitis
+erupcion piel ampollas enrojecimiento picazon,Dermatitis
+erupcion piel descamacion enrojecimiento,Dermatitis
+erupcion piel picazon inflamacion enrojecimiento,Dermatitis
+erupcion piel ampollas descamacion picazon,Dermatitis
+erupcion piel enrojecimiento picazon intensa,Dermatitis
+erupcion piel picazon descamacion inflamacion,Dermatitis
+ojos rojos picazon lagrimeo,Conjuntivitis
+ojos rojos secrecion lagrimeo constante,Conjuntivitis
+ojos rojos sensibilidad luz secrecion amarilla,Conjuntivitis
+ojos rojos picazon secrecion pegajosa,Conjuntivitis
+ojos rojos picazon lagrimeo secrecion,Conjuntivitis
+ojos rojos sensibilidad luz picazon,Conjuntivitis
+ojos rojos secrecion lagrimeo picazon,Conjuntivitis
+ojos rojos picazon secrecion constante,Conjuntivitis
+ojos rojos sensibilidad luz lagrimeo,Conjuntivitis
+ojos rojos secrecion pegajosa picazon,Conjuntivitis
+ojos rojos picazon intensa lagrimeo,Conjuntivitis
+ojos rojos secrecion amarilla sensibilidad,Conjuntivitis
